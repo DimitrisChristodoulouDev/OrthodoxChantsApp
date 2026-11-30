@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Orthodox Chants",
+    "slug": "orthodox-chants",
+    "version": "1.0.0",
+    "ios": {
+      "bundleIdentifier": "com.orthodoxchants.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.orthodoxchants.app"
+    }
+  }
+}
